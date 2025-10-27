@@ -9,7 +9,7 @@ include(spdlog.cmake)
 
 add_executable(TestSpdlog main.cpp)
 
-target_link_libraries(TestSpdlog spdlog::spdlog)
+#target_link_libraries(TestSpdlog spdlog::spdlog)
 
 include(GNUInstallDirs)
 install(TARGETS TestSpdlog
